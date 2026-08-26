@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Velor — Considered clothing</title>
+    <meta
+      name="description"
+      content="Velor makes considered clothing, accessories, and useful objects for the long middle of life."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+                       <!-- annocements -->
+    <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER $150 — THE WINTER EDIT HAS ARRIVED</div>
+                          <!-- head -->
+    <header class="site-header">
+      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      <nav class="desktop-nav">
+        <a href="#edit">Shop</a>
+        <a href="#journal">Journal</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="logo" href="#">Velor</a>
+      <div class="header-actions">
+        <button id="searchButton">⌕ <span>Search</span></button>
+        <button id="savedButton">♡ <span>Saved</span><b id="savedCount">0</b></button>
+        <button id="bagButton">♧ <span>Bag</span><b id="bagCount">0</b></button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav">
+        <a href="#edit">Shop</a>
+        <a href="#journal">Journal</a>
+        <a href="#about">About</a>
+        <button id="mobileSearchButton">Search</button>
+      </nav>
+    </header>
+
+    <aside class="drawer search-drawer" id="searchDrawer" aria-hidden="true">
+      <button class="close-button" data-close="searchDrawer">×</button>
+      <span class="eyebrow">Find your piece</span>
+      <input id="searchInput" type="search" placeholder="Try “silk”, “ink”..." />
+      <p id="searchMessage">Search the Sable wardrobe by material, color, or silhouette.</p>
+    </aside>
+
+    <aside class="drawer bag-drawer" id="bagDrawer" aria-hidden="true">
+      <button class="close-button" data-close="bagDrawer">×</button>
+      <span class="eyebrow">Your bag / <span id="bagDrawerCount">00</span></span>
+      <div id="bagItems"><p>Your considered selection is waiting here.</p></div>
+    </aside>
+      <!-- main title -->
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-copy reveal">
+          <span class="eyebrow red">A study in restraint / 01—25</span>
+          <h1>Timeless<br />pieces,<br /><em>quietly</em><br />refined.</h1>
+          <p>An edited collection of timeless pieces, designed for a life of effortless elegance.</p>
+          <a class="text-link" href="#edit">Explore the edit <span>—</span></a>
+        </div>
+        <figure class="hero-image reveal">
+          <img src="./images/sable-ivory-dress.jpg" alt="Woman in an ivory linen dress" />
+          <span class="stamp">Velor / 2026</span>
+          <figcaption>LOOK 01 / THE ARRIVAL</figcaption>
+        </figure>
+      </section>
+
+      <section class="category-row" aria-label="Shop categories">
+        <a href="#edit"><img src="./images/sable-ivory-dress.jpg" alt="" /><span>New in</span><small>18 pieces</small></a>
+        <a href="#edit"><img src="./images/sable-silk-blouse.jpg" alt="" /><span>Women</span><small>42 pieces</small></a>
+        <a href="#edit"><img src="./images/sable-leather-bag.jpg" alt="" /><span>Bags</span><small>11 pieces</small></a>
+        <a href="#edit"><img src="./images/sable-jewelry.jpg" alt="" /><span>Accessories</span><small>09 pieces</small></a>
+        <a href="#edit"><img src="./images/sable-coat.jpg" alt="" /><span>Coats</span><small>06 pieces</small></a>
+        <a href="#edit"><img src="./images/sable-column-skirt.jpg" alt="" /><span>Coperate</span><small>24 pieces</small></a>
+      </section>
+
+      <section class="section" id="edit">
+        <div class="section-heading">
+          <div><small>01 / 04</small><h2>This week's edit</h2></div>
+          <p>Pieces with a point of view. Nothing that needs explaining.</p>
+        </div>
+        <div class="editorial-grid">
+          <a href="#products"><img src="./images/sable-ivory-dress.jpg" alt="Ivory linen dress" /><span>The ceremony of an ordinary day</span></a>
+          <a href="#products"><img src="./images/sable-jewelry.jpg" alt="Amber jewelry" /><span>Objects of attention</span></a>
+          <a href="#products"><img src="./images/sable-leather-bag.jpg" alt="Black leather bag" /><span>Carry less, choose well</span></a>
+        </div>
+      </section>
+
+      <section class="manifesto">
+        <blockquote>“The best things<br />grow quieter<br /><em>with time.</em>”</blockquote>
+        <div><strong>Our point of view</strong><p>We make clothes for the long middle of life: the unphotographed hours, the repeat days, the places you return to.</p><a class="text-link" href="#footer">Read our story —</a></div>
+      </section>
+
+      <section class="collection section">
+        <img src="./images/sable-coat.jpg" alt="Espresso wool coat" />
+        <div><span class="eyebrow">The collection / winter 2025</span><h2>Made for<br /><em>the long way.</em></h2><p>Dense wool, washed silk, and tailoring that keeps its shape after a life well lived.</p><a class="dark-button" href="#products">View the collection</a></div>
+      </section>
+
+      <section class="section" id="products">
+        <div class="section-heading">
+          <div><small>02 / 04</small><h2>Quiet essentials</h2></div>
+          <p>The pieces we reach for first.</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="section" id="journal">
+        <div class="section-heading"><div><small>03 / 04</small><h2>From the journal</h2></div><p>Notes on making, wearing, and keeping.</p></div>
+        <div class="journal-grid">
+          <article><img src="./images/sable-column-skirt.jpg" alt="Black column skirt" /><h3>On wearing one good thing</h3><p>A conversation about repetition, instinct, and dressing without a deadline.</p><a class="text-link" href="#newsletter">Read the conversation —</a></article>
+          <article><img src="./images/sable-silk-blouse.jpg" alt="Clay silk blouse" /><h3>A softer structure</h3><p>The case for clothes that meet you halfway.</p><a class="text-link" href="#newsletter">Read note —</a></article>
+        </div>
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <div><span class="eyebrow">04 / stay close</span><h2>Letters from<br /><em>Sable.</em></h2></div>
+        <div><p>New pieces, studio notes, and occasional reasons to get dressed. No noise.</p><form id="newsletterForm"><input id="emailInput" type="email" placeholder="Your email address" required /><button>Join us →</button></form><small id="newsletterMessage"></small></div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div><div class="footer-logo">Velor</div><p>Considered clothing and accessories for the everyday extraordinary.</p></div>
+      <div><h4>Explore</h4><a href="#edit">New arrivals</a><a href="#products">Clothing</a><a href="#products">Objects</a></div>
+      <div><h4>Care</h4><a href="#footer">Shipping & returns</a><a href="#footer">Care guide</a><a href="#footer">Contact</a></div>
+      <div><h4>Follow</h4><a href="#footer">Instagram</a><a href="#footer">Pinterest</a><a href="#footer">Stockists</a></div>
+    </footer>
+    <div class="toast" id="toast"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
